@@ -117,6 +117,7 @@ Focus areas:
 | :--- | :--- | :--- |
 | [News-LLM](https://github.com/AlirezaDa-jc/News-LLM) | Context-aware news retrieval and question answering using retrieval-augmented generation. | Python, LLaMA, Weaviate, Flask, Next.js |
 | [Computer Vision Car Plates](https://github.com/AlirezaDa-jc/Computer-Vision-Car-Plates) | Computer vision pipeline for license plate processing, corner prediction, extraction, and anonymization. | Python, OpenCV, CNN, YOLO |
+| [Facial Emotions Classification MLP](https://github.com/AlirezaDa-jc/Facial-Emotions-Classification-MLP) | Experimental study of facial expression classification using Multi-Layer Perceptrons (MLPs) on the FER2013 dataset, featuring configurable neural network architectures, training workflows, and reproducibility utilities. | Python, MLP, ANN, FER2013 |
 
 ### Software Engineering & Backend Systems
 

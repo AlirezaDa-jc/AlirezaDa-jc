@@ -274,29 +274,6 @@ and Internet of Things.
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=AlirezaDa-jc&theme=github-dark-blue&hide_border=true)](https://github.com/AlirezaDa-jc)
-
-</div>
-
----
-
-## Connect With Me
-
-I am interested in connecting with engineers, researchers,
-and professionals working in artificial intelligence,
-software engineering, and interdisciplinary research.
-
-- **LinkedIn:** [Alireza Dolatabadi](https://www.linkedin.com/in/alireza-dolatabadi-jc/)
-- **Email:** [alireza.dolatabadi.jc@gmail.com](mailto:alireza.dolatabadi.jc@gmail.com)
-- **GitHub:** [AlirezaDa-jc](https://github.com/AlirezaDa-jc)
-- **Location:** Osnabrück, Germany
-
----
-
 <div align="center">
 
 **Artificial Intelligence · Software Engineering · Cognitive Science**
